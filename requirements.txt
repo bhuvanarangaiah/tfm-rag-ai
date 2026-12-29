@@ -17,6 +17,7 @@ sentence-transformers==6.3.0
 rank-bm25==0.2.2
 faiss-cpu==1.16.0
 ranx==0.3.21
+pymongo==4.20.3        # base documental (JSON); servidor: imagen Docker mongo:8.0.40
 
 # Análisis y estadística
 numpy==2.5.5

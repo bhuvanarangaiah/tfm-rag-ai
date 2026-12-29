@@ -30,6 +30,11 @@ wandb/
 # Material del curso (no es parte del repositorio)
 GuiaProyectoTFM.pdf
 Guia TFM/*
+docs/registro_uso_ia.md
+fuentes_unidas_nuevoUniverso_Entrega_gitt.csv
+
+# Instrucciones locales para Claude Code
+CLAUDE.md
 
 # SO / editores
 .DS_Store
