@@ -22,6 +22,16 @@ source .venv/bin/activate
 ```
 Para Colab (GPU T4): `pip install -r requirements-colab.txt`.
 
+## Comparación JSON, SQL y vectorial
+Diseño e hipótesis en `docs/diseno_bases_datos.md`. Requiere Docker y Ollama con `qwen3.5:4b`.
+```bash
+docker run -d --name tfm-mongo -p 127.0.0.1:27017:27017 -v tfm-mongo-datos:/data/db --memory 3g mongo:8.0.40 --wiredTigerCacheSizeGB 1
+python src/bd/motor.py data/processed/registros_anonimizados.csv --salida results/bd_real --codificador intfloat/multilingual-e5-base
+python src/bd/sistema.py data/processed/registros_anonimizados.csv --almacen results/bd_real --particion prueba
+python src/bd/evaluar.py results/bd_real/respuestas_prueba.jsonl
+```
+Si el contenedor ya existe: `docker start tfm-mongo`. Pruebas: `python -m unittest discover -s tests`.
+
 ## Flujo de trabajo
 - Una rama por línea de trabajo; cambios por *pull request* con revisión cruzada.
 - No se suben datos, índices ni credenciales.

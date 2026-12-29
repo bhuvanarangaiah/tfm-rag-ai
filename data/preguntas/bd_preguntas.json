@@ -1,0 +1,923 @@
+[
+ {
+  "id": "FIL01",
+  "tipo": "filtro",
+  "particion": "desarrollo",
+  "pregunta": "¿Cuántos registros hay en Antioquia en el periodo 2000-2004?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "ANTIOQUIA"
+    ],
+    "periodo": [
+     "2000-2004"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "FIL02",
+  "tipo": "filtro",
+  "particion": "desarrollo",
+  "pregunta": "¿Cuántos registros corresponden a mujeres en el departamento del Meta?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "META"
+    ],
+    "sexo": [
+     "MUJER"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "FIL03",
+  "tipo": "filtro",
+  "particion": "desarrollo",
+  "pregunta": "¿Cuántos registros de secuestro hay en el Cesar?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "CESAR"
+    ],
+    "th_se": [
+     1
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "FIL04",
+  "tipo": "filtro",
+  "particion": "desarrollo",
+  "pregunta": "¿Cuántos registros hay de personas de 60 años o más en Santander?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "SANTANDER"
+    ],
+    "rango_edad": [
+     "60+"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "FIL05",
+  "tipo": "filtro",
+  "particion": "desarrollo",
+  "pregunta": "¿Cuántos registros tienen como presunto responsable a paramilitares en el Magdalena?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "MAGDALENA"
+    ],
+    "pres_resp_paramilitares": [
+     1
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "FIL06",
+  "tipo": "filtro",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros hay en Caquetá en el periodo 1995-1999?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "CAQUETA"
+    ],
+    "periodo": [
+     "1995-1999"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "FIL07",
+  "tipo": "filtro",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros de hombres de 18 a 28 años hay en Norte de Santander?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "NORTE DE SANTANDER"
+    ],
+    "sexo": [
+     "HOMBRE"
+    ],
+    "rango_edad": [
+     "18-28"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "FIL08",
+  "tipo": "filtro",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros de desaparición forzada hay en el Valle del Cauca?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "VALLE DEL CAUCA"
+    ],
+    "th_df": [
+     1
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "FIL09",
+  "tipo": "filtro",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros hay en Bogotá?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "BOGOTA"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "FIL10",
+  "tipo": "filtro",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros de reclutamiento corresponden a personas de 12 a 17 años?",
+  "consulta": {
+   "filtro": {
+    "th_ru": [
+     1
+    ],
+    "rango_edad": [
+     "12-17"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "FIL11",
+  "tipo": "filtro",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros tienen como presunto responsable al ELN en Arauca?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "ARAUCA"
+    ],
+    "pres_resp_guerr_eln": [
+     1
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "FIL12",
+  "tipo": "filtro",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros de mujeres hay en el periodo 2005-2009?",
+  "consulta": {
+   "filtro": {
+    "sexo": [
+     "MUJER"
+    ],
+    "periodo": [
+     "2005-2009"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "FIL13",
+  "tipo": "filtro",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros hay en Putumayo con presunta responsabilidad de agentes estatales?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "PUTUMAYO"
+    ],
+    "pres_resp_agentes_estatales": [
+     1
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "FIL14",
+  "tipo": "filtro",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros de hombres de 29 a 59 años hay en Córdoba?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "CORDOBA"
+    ],
+    "sexo": [
+     "HOMBRE"
+    ],
+    "rango_edad": [
+     "29-59"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "FIL15",
+  "tipo": "filtro",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros tienen como presunto responsable a las FARC en el periodo 2000-2004?",
+  "consulta": {
+   "filtro": {
+    "periodo": [
+     "2000-2004"
+    ],
+    "pres_resp_guerr_farc": [
+     1
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "AGR01",
+  "tipo": "agregacion",
+  "particion": "desarrollo",
+  "pregunta": "¿Qué departamento tiene más registros?",
+  "consulta": {
+   "filtro": {},
+   "op": "mayor",
+   "por": "departamento"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "AGR02",
+  "tipo": "agregacion",
+  "particion": "desarrollo",
+  "pregunta": "¿En qué periodo de cinco años hay más registros?",
+  "consulta": {
+   "filtro": {},
+   "op": "mayor",
+   "por": "periodo"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "AGR03",
+  "tipo": "agregacion",
+  "particion": "desarrollo",
+  "pregunta": "¿Qué rango de edad tiene más registros entre las mujeres?",
+  "consulta": {
+   "filtro": {
+    "sexo": [
+     "MUJER"
+    ]
+   },
+   "op": "mayor",
+   "por": "rango_edad"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "AGR04",
+  "tipo": "agregacion",
+  "particion": "desarrollo",
+  "pregunta": "¿Qué departamento tiene más registros de secuestro?",
+  "consulta": {
+   "filtro": {
+    "th_se": [
+     1
+    ]
+   },
+   "op": "mayor",
+   "por": "departamento"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "AGR05",
+  "tipo": "agregacion",
+  "particion": "desarrollo",
+  "pregunta": "¿Qué sexo tiene menos registros en Nariño?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "NARINO"
+    ]
+   },
+   "op": "menor",
+   "por": "sexo"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "AGR06",
+  "tipo": "agregacion",
+  "particion": "prueba",
+  "pregunta": "¿Qué departamento tiene más registros de mujeres?",
+  "consulta": {
+   "filtro": {
+    "sexo": [
+     "MUJER"
+    ]
+   },
+   "op": "mayor",
+   "por": "departamento"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "AGR07",
+  "tipo": "agregacion",
+  "particion": "prueba",
+  "pregunta": "¿En qué periodo hay más registros en Antioquia?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "ANTIOQUIA"
+    ]
+   },
+   "op": "mayor",
+   "por": "periodo"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "AGR08",
+  "tipo": "agregacion",
+  "particion": "prueba",
+  "pregunta": "¿Qué departamento tiene más registros de reclutamiento?",
+  "consulta": {
+   "filtro": {
+    "th_ru": [
+     1
+    ]
+   },
+   "op": "mayor",
+   "por": "departamento"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "AGR09",
+  "tipo": "agregacion",
+  "particion": "prueba",
+  "pregunta": "¿Qué rango de edad tiene más registros de reclutamiento?",
+  "consulta": {
+   "filtro": {
+    "th_ru": [
+     1
+    ]
+   },
+   "op": "mayor",
+   "por": "rango_edad"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "AGR10",
+  "tipo": "agregacion",
+  "particion": "prueba",
+  "pregunta": "¿En qué periodo hay más registros con presunta responsabilidad de paramilitares?",
+  "consulta": {
+   "filtro": {
+    "pres_resp_paramilitares": [
+     1
+    ]
+   },
+   "op": "mayor",
+   "por": "periodo"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "AGR11",
+  "tipo": "agregacion",
+  "particion": "prueba",
+  "pregunta": "¿Qué departamento tiene más registros con presunta responsabilidad de las FARC?",
+  "consulta": {
+   "filtro": {
+    "pres_resp_guerr_farc": [
+     1
+    ]
+   },
+   "op": "mayor",
+   "por": "departamento"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "AGR12",
+  "tipo": "agregacion",
+  "particion": "prueba",
+  "pregunta": "¿En qué periodo hay más registros de secuestro?",
+  "consulta": {
+   "filtro": {
+    "th_se": [
+     1
+    ]
+   },
+   "op": "mayor",
+   "por": "periodo"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "AGR13",
+  "tipo": "agregacion",
+  "particion": "prueba",
+  "pregunta": "¿Qué rango de edad tiene menos registros en Bogotá?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "BOGOTA"
+    ]
+   },
+   "op": "menor",
+   "por": "rango_edad"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "AGR14",
+  "tipo": "agregacion",
+  "particion": "prueba",
+  "pregunta": "¿Qué departamento tiene más registros en el periodo 1985-1989?",
+  "consulta": {
+   "filtro": {
+    "periodo": [
+     "1985-1989"
+    ]
+   },
+   "op": "mayor",
+   "por": "departamento"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "AGR15",
+  "tipo": "agregacion",
+  "particion": "prueba",
+  "pregunta": "¿Qué departamento tiene más registros con presunta responsabilidad de agentes estatales?",
+  "consulta": {
+   "filtro": {
+    "pres_resp_agentes_estatales": [
+     1
+    ]
+   },
+   "op": "mayor",
+   "por": "departamento"
+  },
+  "interpretacion": ""
+ },
+ {
+  "id": "APR01",
+  "tipo": "aproximada",
+  "particion": "desarrollo",
+  "pregunta": "¿Cuántos registros hay de adolescentes en el Eje Cafetero?",
+  "consulta": {
+   "filtro": {
+    "rango_edad": [
+     "12-17"
+    ],
+    "departamento": [
+     "CALDAS",
+     "QUINDIO",
+     "RISARALDA"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": "adolescentes = 12-17; Eje Cafetero = Caldas, Quindío y Risaralda"
+ },
+ {
+  "id": "APR02",
+  "tipo": "aproximada",
+  "particion": "desarrollo",
+  "pregunta": "¿Cuántos registros hay de menores de edad en el Chocó?",
+  "consulta": {
+   "filtro": {
+    "rango_edad": [
+     "0-11",
+     "12-17"
+    ],
+    "departamento": [
+     "CHOCO"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": "menores = 0-17"
+ },
+ {
+  "id": "APR03",
+  "tipo": "aproximada",
+  "particion": "desarrollo",
+  "pregunta": "¿Cuántos registros atribuidos a las guerrillas hay en el Huila?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "HUILA"
+    ]
+   },
+   "op": "contar",
+   "alguno_de": [
+    "pres_resp_guerr_farc",
+    "pres_resp_guerr_eln",
+    "pres_resp_guerr_otra"
+   ]
+  },
+  "interpretacion": "guerrillas = FARC, ELN u otra"
+ },
+ {
+  "id": "APR04",
+  "tipo": "aproximada",
+  "particion": "desarrollo",
+  "pregunta": "¿Cuántos registros hay en los años noventa en el Tolima?",
+  "consulta": {
+   "filtro": {
+    "periodo": [
+     "1990-1994",
+     "1995-1999"
+    ],
+    "departamento": [
+     "TOLIMA"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": "años noventa = 1990-1999"
+ },
+ {
+  "id": "APR05",
+  "tipo": "aproximada",
+  "particion": "desarrollo",
+  "pregunta": "¿Cuántas niñas menores de 12 años aparecen en los registros?",
+  "consulta": {
+   "filtro": {
+    "sexo": [
+     "MUJER"
+    ],
+    "rango_edad": [
+     "0-11"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": "niñas = mujeres de 0-11"
+ },
+ {
+  "id": "APR06",
+  "tipo": "aproximada",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros hay de adultos mayores en Boyacá?",
+  "consulta": {
+   "filtro": {
+    "rango_edad": [
+     "60+"
+    ],
+    "departamento": [
+     "BOYACA"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": "adultos mayores = 60 o más"
+ },
+ {
+  "id": "APR07",
+  "tipo": "aproximada",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros hay en la costa Caribe continental?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "ATLANTICO",
+     "BOLIVAR",
+     "CESAR",
+     "CORDOBA",
+     "LA GUAJIRA",
+     "MAGDALENA",
+     "SUCRE"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": "7 departamentos; sin San Andrés"
+ },
+ {
+  "id": "APR08",
+  "tipo": "aproximada",
+  "particion": "prueba",
+  "pregunta": "¿Cuántas mujeres jóvenes aparecen en registros de la capital del país?",
+  "consulta": {
+   "filtro": {
+    "sexo": [
+     "MUJER"
+    ],
+    "rango_edad": [
+     "18-28"
+    ],
+    "departamento": [
+     "BOGOTA"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": "jóvenes = 18-28; capital = Bogotá"
+ },
+ {
+  "id": "APR09",
+  "tipo": "aproximada",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros hay en la región Pacífica durante la primera década de los 2000?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "CAUCA",
+     "CHOCO",
+     "NARINO",
+     "VALLE DEL CAUCA"
+    ],
+    "periodo": [
+     "2000-2004",
+     "2005-2009"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": "Cauca, Chocó, Nariño y Valle; 2000-2009"
+ },
+ {
+  "id": "APR10",
+  "tipo": "aproximada",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros de secuestro se atribuyen a grupos guerrilleros?",
+  "consulta": {
+   "filtro": {
+    "th_se": [
+     1
+    ]
+   },
+   "op": "contar",
+   "alguno_de": [
+    "pres_resp_guerr_farc",
+    "pres_resp_guerr_eln",
+    "pres_resp_guerr_otra"
+   ]
+  },
+  "interpretacion": "guerrillas = FARC, ELN u otra"
+ },
+ {
+  "id": "APR11",
+  "tipo": "aproximada",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros hay en los Llanos Orientales?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "ARAUCA",
+     "CASANARE",
+     "META",
+     "VICHADA"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": "Arauca, Casanare, Meta y Vichada"
+ },
+ {
+  "id": "APR12",
+  "tipo": "aproximada",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos varones menores de edad fueron reclutados según los registros?",
+  "consulta": {
+   "filtro": {
+    "sexo": [
+     "HOMBRE"
+    ],
+    "rango_edad": [
+     "0-11",
+     "12-17"
+    ],
+    "th_ru": [
+     1
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": "menores = 0-17"
+ },
+ {
+  "id": "APR13",
+  "tipo": "aproximada",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros hay en la Amazonia colombiana?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "AMAZONAS",
+     "CAQUETA",
+     "GUAINIA",
+     "GUAVIARE",
+     "PUTUMAYO",
+     "VAUPES"
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": "Amazonas, Caquetá, Guainía, Guaviare, Putumayo y Vaupés"
+ },
+ {
+  "id": "APR14",
+  "tipo": "aproximada",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros hay en los ochenta atribuidos a la fuerza pública u otros agentes del Estado?",
+  "consulta": {
+   "filtro": {
+    "periodo": [
+     "1980-1984",
+     "1985-1989"
+    ],
+    "pres_resp_agentes_estatales": [
+     1
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": "ochenta = 1980-1989; fuerza pública = agentes estatales"
+ },
+ {
+  "id": "APR15",
+  "tipo": "aproximada",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros atribuidos a las autodefensas hay en el Cesar y La Guajira?",
+  "consulta": {
+   "filtro": {
+    "departamento": [
+     "CESAR",
+     "LA GUAJIRA"
+    ],
+    "pres_resp_paramilitares": [
+     1
+    ]
+   },
+   "op": "contar"
+  },
+  "interpretacion": "autodefensas = paramilitares"
+ },
+ {
+  "id": "SIN01",
+  "tipo": "sin_respuesta",
+  "particion": "desarrollo",
+  "pregunta": "¿En qué municipio hay más registros?",
+  "consulta": null,
+  "interpretacion": "el dato no existe"
+ },
+ {
+  "id": "SIN02",
+  "tipo": "sin_respuesta",
+  "particion": "desarrollo",
+  "pregunta": "¿Cuántos registros corresponden a personas indígenas?",
+  "consulta": null,
+  "interpretacion": "el dato no existe"
+ },
+ {
+  "id": "SIN03",
+  "tipo": "sin_respuesta",
+  "particion": "desarrollo",
+  "pregunta": "¿Cuál era la ocupación más frecuente?",
+  "consulta": null,
+  "interpretacion": "el dato no existe"
+ },
+ {
+  "id": "SIN04",
+  "tipo": "sin_respuesta",
+  "particion": "desarrollo",
+  "pregunta": "¿Cuántos registros hay del año 2003 exactamente?",
+  "consulta": null,
+  "interpretacion": "el dato no existe"
+ },
+ {
+  "id": "SIN05",
+  "tipo": "sin_respuesta",
+  "particion": "desarrollo",
+  "pregunta": "¿Cuántas personas fueron encontradas con vida?",
+  "consulta": null,
+  "interpretacion": "el dato no existe"
+ },
+ {
+  "id": "SIN06",
+  "tipo": "sin_respuesta",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros corresponden a personas de exactamente 25 años?",
+  "consulta": null,
+  "interpretacion": "el dato no existe"
+ },
+ {
+  "id": "SIN07",
+  "tipo": "sin_respuesta",
+  "particion": "prueba",
+  "pregunta": "¿Qué entidad aportó más registros?",
+  "consulta": null,
+  "interpretacion": "el dato no existe"
+ },
+ {
+  "id": "SIN08",
+  "tipo": "sin_respuesta",
+  "particion": "prueba",
+  "pregunta": "¿Cuántas personas tenían hijos?",
+  "consulta": null,
+  "interpretacion": "el dato no existe"
+ },
+ {
+  "id": "SIN09",
+  "tipo": "sin_respuesta",
+  "particion": "prueba",
+  "pregunta": "¿En qué mes del año ocurrieron más casos?",
+  "consulta": null,
+  "interpretacion": "el dato no existe"
+ },
+ {
+  "id": "SIN10",
+  "tipo": "sin_respuesta",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos registros corresponden a personas afrodescendientes?",
+  "consulta": null,
+  "interpretacion": "el dato no existe"
+ },
+ {
+  "id": "SIN11",
+  "tipo": "sin_respuesta",
+  "particion": "prueba",
+  "pregunta": "¿Cuál es el nombre de la persona más joven?",
+  "consulta": null,
+  "interpretacion": "el dato no existe"
+ },
+ {
+  "id": "SIN12",
+  "tipo": "sin_respuesta",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos casos ocurrieron en Medellín?",
+  "consulta": null,
+  "interpretacion": "el dato no existe"
+ },
+ {
+  "id": "SIN13",
+  "tipo": "sin_respuesta",
+  "particion": "prueba",
+  "pregunta": "¿Cuántas personas eran estudiantes universitarias?",
+  "consulta": null,
+  "interpretacion": "el dato no existe"
+ },
+ {
+  "id": "SIN14",
+  "tipo": "sin_respuesta",
+  "particion": "prueba",
+  "pregunta": "¿Cuántos casos tienen sentencia judicial?",
+  "consulta": null,
+  "interpretacion": "el dato no existe"
+ },
+ {
+  "id": "SIN15",
+  "tipo": "sin_respuesta",
+  "particion": "prueba",
+  "pregunta": "¿Cuántas personas eran extranjeras?",
+  "consulta": null,
+  "interpretacion": "el dato no existe"
+ }
+]
