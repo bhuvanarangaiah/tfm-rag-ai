@@ -28,9 +28,28 @@ Para Colab (GPU T4): `pip install -r requirements-colab.txt`.
 - Cada tabla y figura debe poder reproducirse con una config y un comando.
 
 ## Estado
-- [ ] Fase 1: protocolo y organización
+- [ ] Fase 1: protocolo y organización (semanas 1–2)
   - [x] Repositorio creado
   - [x] Entorno fijado (Python 3.13, `requirements-lock.txt`)
-  - [ ] Protocolo completo (nombres, tutor, versión y fecha)
+  - [x] Protocolo completo (nombres, tutor, versión y fecha)
   - [ ] Hipótesis y métricas congeladas (etiqueta `protocol-v1.0` tras revisión cruzada)
   - [ ] Revisión cruzada y protección de `main` activadas
+
+- [ ] Fase 2: revisión de literatura (semanas 1–4)
+  - [ ] Búsqueda en Google Scholar, ACL Anthology, arXiv, Scopus, IEEE Xplore
+  - [ ] Matriz de artículos completa (`docs/literature_matrix.csv`)
+  - [ ] Priorizados trabajos 2023–2026 que evalúan configuraciones (no solo presentan sistemas)
+  - [ ] Revisado solapamiento con trabajos similares (hiperparámetros RAG, chunking, AI Act benchmark)
+  - [ ] Párrafo de brecha cerrado en `docs/protocolo.md` (sección 1)
+  - [ ] Referencias marcadas `†` verificadas antes de citar
+
+- [ ] Fase 3: datos (semanas 2–6)
+  - [ ] Documentos descargados desde fuente oficial (6–10) y registrados en `data/corpus_manifest.csv`
+  - [ ] Texto extraído (PDF/HTML) y calidad de extracción medida (tablas, encabezados, notas al pie, numeración)
+  - [ ] Estructura conservada (documento → capítulo → artículo → sección)
+  - [ ] Banco de preguntas (200–300) construido y validado manualmente
+  - [ ] Doble anotación ≥20 % con kappa de Cohen calculado
+  - [ ] Preguntas interpretativas/generales excluidas o marcadas
+  - [ ] Subconjuntos desarrollo/prueba separados
+  - [ ] Corpus de RAGBench (EManual, TechQA, DelucionQA) reconstruido con evidencia definida
+  - [ ] Corpus y preguntas congelados (versión y fecha registradas)

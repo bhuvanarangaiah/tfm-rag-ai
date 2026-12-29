@@ -29,6 +29,7 @@ wandb/
 
 # Material del curso (no es parte del repositorio)
 GuiaProyectoTFM.pdf
+Guia TFM/*
 
 # SO / editores
 .DS_Store
