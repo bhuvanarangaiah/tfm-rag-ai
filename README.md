@@ -37,11 +37,11 @@ Para Colab (GPU T4): `pip install -r requirements-colab.txt`.
 
 - [ ] Fase 2: revisión de literatura (semanas 1–4)
   - [ ] Búsqueda en Google Scholar, ACL Anthology, arXiv, Scopus, IEEE Xplore
-  - [ ] Matriz de artículos completa (`docs/literature_matrix.csv`)
+  - [ ] Matriz de artículos completa (`docs/literature_matrix.csv`): borrador de 54 trabajos, falta lectura y revisión de los autores
   - [ ] Priorizados trabajos 2023–2026 que evalúan configuraciones (no solo presentan sistemas)
   - [ ] Revisado solapamiento con trabajos similares (hiperparámetros RAG, chunking, AI Act benchmark)
   - [ ] Párrafo de brecha cerrado en `docs/protocolo.md` (sección 1)
-  - [ ] Referencias marcadas `†` verificadas antes de citar
+  - [x] Referencias marcadas `†` verificadas antes de citar (`docs/referencias_guia.md`)
 
 - [ ] Fase 3: datos (semanas 2–6)
   - [ ] Documentos descargados desde fuente oficial (6–10) y registrados en `data/corpus_manifest.csv`
